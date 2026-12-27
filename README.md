@@ -67,3 +67,6 @@ The business should review rider costs, store operating costs, and pricing strat
 ## 9. Conclusion
 
 The analysis highlights opportunities to improve the profitability of night-time delivery while maintaining customer engagement and service quality.
+10. Looker Studio Dashboard
+
+"View Zippto Business Performance Dashboard" (https://datastudio.google.com/reporting/2ff84a28-e57b-44bb-97bf-b9006c81ca27)
